@@ -1,0 +1,161 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|c:\\yekomsoft\\csvmapper\\csvmapper\\csvmapper\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|solutionrelative:csvmapper\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|c:\\yekomsoft\\csvmapper\\csvmapper\\csvmapper\\services\\destinationdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|solutionrelative:csvmapper\\services\\destinationdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|c:\\yekomsoft\\csvmapper\\csvmapper\\csvmapper\\services\\mapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|solutionrelative:csvmapper\\services\\mapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|c:\\yekomsoft\\csvmapper\\csvmapper\\csvmapper\\forms\\formaddeditdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|solutionrelative:csvmapper\\forms\\formaddeditdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|C:\\YekomSoft\\CsvMapper\\CsvMapper\\csvmapper\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|solutionrelative:csvmapper\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|C:\\YekomSoft\\CsvMapper\\CsvMapper\\csvmapper\\forms\\formaddeditdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|solutionrelative:csvmapper\\forms\\formaddeditdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|c:\\yekomsoft\\csvmapper\\csvmapper\\csvmapper\\entities\\destinationdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|solutionrelative:csvmapper\\entities\\destinationdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|c:\\yekomsoft\\csvmapper\\csvmapper\\csvmapper\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA5244EA-816A-445A-84A8-E3A0BEB08676}|CsvMapper\\CsvMapper.csproj|solutionrelative:csvmapper\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MapService.cs",
+              "DocumentMoniker": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Services\\MapService.cs",
+              "RelativeDocumentMoniker": "CsvMapper\\Services\\MapService.cs",
+              "ToolTip": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Services\\MapService.cs",
+              "RelativeToolTip": "CsvMapper\\Services\\MapService.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAuwIYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:13:07.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormAddEditDb.cs",
+              "DocumentMoniker": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Forms\\FormAddEditDb.cs",
+              "RelativeDocumentMoniker": "CsvMapper\\Forms\\FormAddEditDb.cs",
+              "ToolTip": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Forms\\FormAddEditDb.cs",
+              "RelativeToolTip": "CsvMapper\\Forms\\FormAddEditDb.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:35:15.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormAddEditDb.cs [Design]",
+              "DocumentMoniker": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Forms\\FormAddEditDb.cs",
+              "RelativeDocumentMoniker": "CsvMapper\\Forms\\FormAddEditDb.cs",
+              "ToolTip": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Forms\\FormAddEditDb.cs [Design]",
+              "RelativeToolTip": "CsvMapper\\Forms\\FormAddEditDb.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:10:16.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Forms\\FormMain.cs",
+              "RelativeDocumentMoniker": "CsvMapper\\Forms\\FormMain.cs",
+              "ToolTip": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Forms\\FormMain.cs [Design]",
+              "RelativeToolTip": "CsvMapper\\Forms\\FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T15:44:03.204Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Forms\\FormMain.cs",
+              "RelativeDocumentMoniker": "CsvMapper\\Forms\\FormMain.cs",
+              "ToolTip": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Forms\\FormMain.cs",
+              "RelativeToolTip": "CsvMapper\\Forms\\FormMain.cs",
+              "ViewState": "AgIAACABAAAAAAAAAAAYwCUBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T15:48:40.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DestinationDbService.cs",
+              "DocumentMoniker": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Services\\DestinationDbService.cs",
+              "RelativeDocumentMoniker": "CsvMapper\\Services\\DestinationDbService.cs",
+              "ToolTip": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Services\\DestinationDbService.cs",
+              "RelativeToolTip": "CsvMapper\\Services\\DestinationDbService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAIAxwCkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:53:04.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DestinationDb.cs",
+              "DocumentMoniker": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Entities\\DestinationDb.cs",
+              "RelativeDocumentMoniker": "CsvMapper\\Entities\\DestinationDb.cs",
+              "ToolTip": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Entities\\DestinationDb.cs",
+              "RelativeToolTip": "CsvMapper\\Entities\\DestinationDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T18:42:41.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CsvMapper\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\YekomSoft\\CsvMapper\\CsvMapper\\CsvMapper\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CsvMapper\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T19:52:03.157Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
